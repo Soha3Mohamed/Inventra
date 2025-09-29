@@ -14,10 +14,10 @@ namespace Inventra_Core.Interfaces
 
         Task<IEnumerable<Product>> GetAllProductsAsync();
 
-        Task<Product> AddProductAsync(Product product);
+        Task AddProductAsync(Product product);
         Task DeleteProductAsync(int productId);
-        Task<Product> UpdateProductAsync(int productId, Product product);
-        Task<bool> SaveChangesAsync();
+        Task UpdateProductAsync(Product product);
+        Task SaveChangesAsync();
         
     }
 }
