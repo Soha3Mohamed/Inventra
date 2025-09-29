@@ -16,6 +16,6 @@ namespace Inventra_Core.Interfaces
 
         Task UpdateAsync(User user);
         Task DeleteAsync(int id);
-        Task<bool> SaveChangesAsync();
+        Task SaveChangesAsync();
     }
 }
